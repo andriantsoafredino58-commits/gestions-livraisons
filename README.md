@@ -23,3 +23,14 @@ Avant de lancer le projet, assurez-vous d'avoir installé :
    ```bash
    git clone https://github.com/andriantsoafredino58-commits/gestions-livraisons.git
    cd gestions-livraisons
+   ## 🔑 Identifiants de test
+
+Pour tester l'application, voici les identifiants créés automatiquement par la base de données (via `php artisan migrate --seed`) :
+
+**Compte Administrateur (accès total) :**
+*   **Email** : `admin@gmail.com`
+*   **Mot de passe** : `password`
+
+**Compte Agent :**
+*   **Email** : `agent@test.com`
+*   **Mot de passe** : `password`
